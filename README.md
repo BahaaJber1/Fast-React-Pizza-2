@@ -2,6 +2,20 @@
 
 A modern pizza ordering app built with React and React Router. Users can browse the menu, add pizzas to their cart, create orders, and track their order status. This project demonstrates advanced routing, data loading, and form handling in React.
 
+<img width="1913" height="898" alt="image" src="https://github.com/user-attachments/assets/5ecbfeff-5ca4-485e-9b28-bf698765657f" />
+
+<img width="1916" height="910" alt="image" src="https://github.com/user-attachments/assets/fcf24519-b458-4e40-a0c9-ee6ab9fbe175" />
+
+<img width="1911" height="910" alt="image" src="https://github.com/user-attachments/assets/6e2ece32-6bec-4262-81f3-a7df4c314629" />
+
+<img width="1916" height="903" alt="image" src="https://github.com/user-attachments/assets/8ab82ffe-1039-4e09-808e-a65a8065d5ed" />
+
+<img width="1916" height="910" alt="image" src="https://github.com/user-attachments/assets/f05b12d0-4ead-424a-a839-9e2206a4352f" />
+
+<img width="1913" height="908" alt="image" src="https://github.com/user-attachments/assets/50bc5ec6-1ffe-4e39-b1e3-abd1227dd1bc" />
+
+
+
 ---
 
 ## Features
